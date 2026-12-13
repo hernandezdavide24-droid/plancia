@@ -1,0 +1,20 @@
+/* Stile Dado, tema Cremisi: pagine pubbliche di Plancia */
+:root { --bg:#0D0A0B; --surface:#171213; --line:#3A2D2E; --ink:#F1EEE9; --muted:#A8A09C; --accent:#C0172F; --accent-text:#E5475C; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.6 Inter, system-ui, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 56px 24px 80px; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; font: 500 13px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 48px; }
+nav a:first-child { margin-right: auto; color: var(--ink); font: 700 20px/1 Cinzel, "Times New Roman", serif; letter-spacing: .14em; }
+a { color: var(--accent-text); }
+h1, h2 { font-family: Cinzel, "Times New Roman", serif; letter-spacing: .03em; }
+h1 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 36px 0 8px; }
+.eyebrow { font: 500 12px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.croce { display: flex; align-items: center; gap: 12px; margin: 20px 0 32px; }
+.croce::before { content: ""; width: 48px; height: 1px; background: var(--accent); }
+.croce::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.croce span { width: 4px; height: 18px; background: var(--accent); box-shadow: 0 0 12px var(--accent); position: relative; }
+.croce span::after { content: ""; position: absolute; left: -5px; top: 4px; width: 14px; height: 4px; background: var(--accent); }
+.box { border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 20px 24px; }
+li { margin-bottom: 6px; }
+footer { margin-top: 56px; color: var(--muted); font-size: 14px; }
